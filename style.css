@@ -15,7 +15,7 @@ body{
     border-radius:1rem ;
 }
 /* card */
-.card{
+.main{
     background: hsl(0, 0%, 100%);
     width: 26rem;
     border: 1px black solid;
@@ -62,7 +62,7 @@ h1:hover{
 }
 /* media mobile*/
 @media (min-width:375px) {
-    .card {
+    .main {
             background: hsl(0, 0%, 100%);
             width: 26rem;
             border: 1px black solid;
@@ -74,7 +74,7 @@ h1:hover{
 }
 /* media Tabs */
 @media (min-width:1024px) {
-    .card {
+    .main {
             background: hsl(0, 0%, 100%);
             width: 35rem;
             border: 1px black solid;
@@ -94,7 +94,7 @@ h1:hover{
             margin: 0.7rem 1rem;
             font-size: 1.1rem;
         }
-    #first {
+        #first {
             height: 20rem;
             width: 34rem;
             background-image: url(Images/illustration-article.svg);
